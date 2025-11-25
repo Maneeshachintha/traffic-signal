@@ -1,0 +1,19 @@
+<div class="traffic-container">
+
+  <div class="signal-box">
+    <app-signal-light
+      *ngFor="let c of colors"
+      [color]="c"
+      [active]="c === currentColor">
+    </app-signal-light>
+  </div>
+
+  <div class="pole"></div>
+  <div class="base"></div>
+
+  <div class="controls">
+    <button (click)="nextLight()">Manual</button>
+    <button (click)="toggleAuto()">{{ autoMode ? 'Stop Auto' : 'Start Auto' }}</button>
+  </div>
+
+</div>
